@@ -1,0 +1,10 @@
+{
+  "contacts": [
+    {
+      "name": "Pedro Perez",
+      "phone": "04242334456",
+      "id": "uDeix6o6iLk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
